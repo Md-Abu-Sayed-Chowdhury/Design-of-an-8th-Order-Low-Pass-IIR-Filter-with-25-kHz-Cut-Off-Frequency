@@ -12,7 +12,6 @@ Hardware implementation of an 8th-order IIR Butterworth low-pass filter with 25 
   - 8-bit Coefficient Quantization
 
 - **Hardware Features**
-  - Fully pipelined architecture
   - 8-bit signed data processing
   - 32-bit internal precision
   - Direct Form I implementation
